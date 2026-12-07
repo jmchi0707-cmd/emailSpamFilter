@@ -12,7 +12,7 @@ public final class Main {
         BloomFilter testBloomFilter = new BloomFilter(50,.01);
         System.out.println(testBloomFilter.getNumBits());
         System.out.println(testBloomFilter.getNumHashFunctions());
-        System.out.println(testBloomFilter.getBitarray().toString());
+        System.out.println(testBloomFilter.getBitarray().toString   ());
         System.out.println(testBloomFilter.getBitarray().toString());
         System.out.println("Testing if empty bit array falsely detects test");
         System.out.println(testBloomFilter.lookup("test"));
