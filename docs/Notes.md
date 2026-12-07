@@ -4,10 +4,11 @@
 - Tokenization
 - Normalization?
 - Bloom filters
-- Classifiers and confusion matrix
+- Classifiers 
+- Confusion matrix
 
 ## Plan
-Make a class that involves noralization and tokenization of text
+Make a class that involves normalization and tokenization of text
 
 
 ## Tokenization
@@ -17,3 +18,6 @@ Make a class that involves noralization and tokenization of text
 Example:
 10 bit array:
 [0,0,0,0,0,0,0,0,0,0]
+
+
+## Byte handling
