@@ -30,14 +30,18 @@ public class Classifier {
             susWordCounter++;
         }
     }
-    public boolean verdict(){
-        if(susWordCounter >= threshold){
-            susWordCounter = 0;
-            return true;
+    // 0 - Legitimate
+    // 1 - Review
+    // 2 - Spam
+    public int verdict(){
+        int thresholdBoundary = Math.min((int)(threshold * 0.1),1);
+        if(susWordCounter > (threshold+thresholdBoundary)){
+            return 0;
+        } else if (susWordCounter < (threshold - thresholdBoundary)) {
+            return 2;
         }
-        else {
-            susWordCounter = 0;
-            return false;
+        else{
+            return 1;
         }
     }
 }

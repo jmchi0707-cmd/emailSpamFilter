@@ -15,14 +15,22 @@ public class EmailSpamFilter {
             bloomFilter.add(s);
         }
     }
-    public boolean processEmail(String word){
+    public void  processEmail(String word){
         String[] processedEmail = textProcessor.process(word);
         for (String s : processedEmail) {
             if (bloomFilter.lookup(s)) {
                 classifier.lookup(s);
             }
         }
-        return classifier.verdict();
+        int verdictInt = classifier.verdict();
+        if(verdictInt == 0){
+            System.out.println("This email is legitimate");
+        } else if (verdictInt == 2) {
+            System.out.println("This email is Spam");
+        } else if (verdictInt == 1){
+            System.out.println("Uncertain if email is Spam please review");
+            System.out.println(word);
+        }
     }
 
 
