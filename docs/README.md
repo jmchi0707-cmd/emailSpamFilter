@@ -57,3 +57,7 @@ https://www.youtube.com/watch?v=F6evDv3SCUw
 https://docs.oracle.com/javase/tutorial/java/nutsandbolts/opsummary.html
 Learning Path class in java (Praying it's similar to python):
 https://www.geeksforgeeks.org/java/java-nio-file-paths-class-in-java/
+Learning more path:
+https://codesignal.com/learn/courses/fundamentals-of-text-data-manipulation-in-java-1/lessons/fundamentals-of-text-data-manipulation-in-java-reading-text-files
+Tutorial for path walking:
+https://www.youtube.com/watch?v=D4WsXWPPnuo&t=123s

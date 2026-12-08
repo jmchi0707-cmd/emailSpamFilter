@@ -1,0 +1,6 @@
+From: doctor@example.com
+To: student@example.com
+Subject: Doctor's Appointment
+Hey student we haven't seen you by in a while and wanted to recommend you making an appointment with us.
+It's important to get regular doctors appointments and we still have lab results from your last visit
+to show you please make sure to get back to us.

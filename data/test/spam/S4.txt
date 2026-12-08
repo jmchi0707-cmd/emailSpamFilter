@@ -1,0 +1,6 @@
+From: rewards@example.com
+To: student@example.com
+Subject: Dirt cheap RAM!
+We have a new promotion for 32gb DDR5 ram at the low low price of 70$ it's a special offer
+for only a limited time just for you! Congrats on being lucky enough to get this promotional deal.
+Make sure to claim it before the end of the day!

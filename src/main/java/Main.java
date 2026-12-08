@@ -1,14 +1,44 @@
-
-
-/**
- * Replace this entry point with the CLI for the selected CS 2400 project.
- */
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.util.stream.Stream;
+import java.io.IOException;
 public final class Main {
-    private Main() {
-        // Utility class.
-    }
+    public static void main(String[] args)throws IOException {
+        EmailSpamFilter testSpamFilter = new EmailSpamFilter(50,.01,2);
+        Path susWordsPath = Paths.get("data/test/Suswords/susWordsData.txt");
+        testSpamFilter.addSuspiciousWord(Files.readString(susWordsPath));
+        ConfusionMatrix testConfusionMatrix = new ConfusionMatrix();
+        Path legitimateEmailData = Paths.get("data/test/legitimate");
 
-    public static void main(String[] args) {
+        try(Stream<Path> subPath=Files.list(legitimateEmailData)){
+        subPath.filter(Files::isRegularFile).forEach(path -> {
+            try {
+                String email = Files.readString(path);
+                testConfusionMatrix.process(testSpamFilter.processEmail(email), "legitimate");
+            } catch (IOException e) {
+                throw new RuntimeException(e);
+            }
 
+        });
+        }catch (IOException a){
+            a.printStackTrace();
+        }
+        Path spamEmailData = Paths.get("data/test/spam");
+
+        try(Stream<Path> subPath=Files.list(spamEmailData)){
+            subPath.filter(Files::isRegularFile).forEach(path -> {
+                try {
+                    String email = Files.readString(path);
+                    testConfusionMatrix.process(testSpamFilter.processEmail(email), "spam");
+                } catch (IOException e) {
+                    throw new RuntimeException(e);
+                }
+
+            });
+        }catch (IOException a){
+            a.printStackTrace();
+        }
+        testConfusionMatrix.summary();
     }
 }
