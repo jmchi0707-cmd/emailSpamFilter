@@ -5,9 +5,12 @@ public class Classifier {
     private final HashSet<String> susWords = new HashSet<>();
     private int susWordCounter = 0;
     private int threshold;
+    public int getSusWordCounter(){
+        return susWordCounter;
+    }
     public Classifier(int threshold){
         this.threshold = threshold;
-        if(threshold < 0 ){
+        if(threshold <= 0 ){
             throw new IllegalArgumentException("Threshold must be greater than 0");
         }
     }
@@ -30,14 +33,21 @@ public class Classifier {
             susWordCounter++;
         }
     }
-    public boolean verdict(){
-        if(susWordCounter >= threshold){
-            susWordCounter = 0;
-            return true;
+    // 0 - Legitimate
+    // 1 - Review
+    // 2 - Spam
+    public int verdict(){
+        int thresholdBoundary = Math.max((int)(threshold * 0.1),1);
+        if(susWordCounter < (threshold-thresholdBoundary)){
+            this.susWordCounter = 0;
+            return 0;
+        } else if (susWordCounter > (threshold + thresholdBoundary)) {
+            this.susWordCounter = 0;
+            return 2;
         }
-        else {
-            susWordCounter = 0;
-            return false;
+        else{
+            this.susWordCounter = 0;
+            return 1;
         }
     }
 }

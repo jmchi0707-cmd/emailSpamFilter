@@ -15,14 +15,41 @@ public class EmailSpamFilter {
             bloomFilter.add(s);
         }
     }
-    public boolean processEmail(String word){
+    // 0 - Legitimate
+    // 1 - Review
+    // 2 - Spam
+    public int processEmail(String word){
         String[] processedEmail = textProcessor.process(word);
         for (String s : processedEmail) {
             if (bloomFilter.lookup(s)) {
                 classifier.lookup(s);
             }
         }
-        return classifier.verdict();
+        int savedSusWordCount = classifier.getSusWordCounter();
+        int verdictInt = classifier.verdict();
+        if(verdictInt == 0){
+            System.out.println(word);
+            System.out.println();
+            System.out.println("This email is legitimate");
+            System.out.println("Amount of suspicious words in this email is: " + savedSusWordCount);
+            System.out.println();
+            return verdictInt;
+        } else if (verdictInt == 2) {
+            System.out.println(word);
+            System.out.println();
+            System.out.println("This email is Spam");
+            System.out.println("Amount of suspicious words in this email is: " + savedSusWordCount);
+            System.out.println();
+            return verdictInt;
+        } else if (verdictInt == 1){
+            System.out.println(word);
+            System.out.println();
+            System.out.println("Uncertain if email is Spam please review");
+            System.out.println("Amount of suspicious words in this email is: " + savedSusWordCount);
+            System.out.println();
+            return verdictInt;
+        }
+        return -1;
     }
 
 
