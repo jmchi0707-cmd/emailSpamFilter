@@ -1,1 +1,7 @@
-edu\cpp\cs2400\starter\MainTest.class
+MainTest.class
+MainTest$BloomFilterTests.class
+MainTest$ClassifierTests.class
+MainTest$OutputAction.class
+MainTest$ConfusionMatrixTests.class
+MainTest$TextProcessingTests.class
+MainTest$EmailFilteringTests.class
