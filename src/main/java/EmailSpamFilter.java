@@ -19,6 +19,10 @@ public class EmailSpamFilter {
     // 1 - Review
     // 2 - Spam
     public int processEmail(String word){
+        if (word.isEmpty()){
+            throw new IllegalArgumentException("Email is empty");
+        }
+
         String[] processedEmail = textProcessor.process(word);
         for (String s : processedEmail) {
             if (bloomFilter.lookup(s)) {

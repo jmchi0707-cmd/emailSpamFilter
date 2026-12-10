@@ -67,6 +67,7 @@ public class ConfusionMatrix {
         falsePositives = 0;
         trueNegatives = 0;
         truePositives = 0;
+        totalEmails = 0;
         automaticallyClassifiedCounter = 0;
         reviewCount = 0;
     }
