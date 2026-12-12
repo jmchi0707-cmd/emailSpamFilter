@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="MainTest$BloomFilterTests" time="0.015" tests="8" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="MainTest$BloomFilterTests" time="0.016" tests="8" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="US"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.12\bin"/>
-    <property name="sun.java.command" value="C:\Users\jmchi\AppData\Local\Temp\surefire18070878601295002741\surefirebooter-20261211154853773_3.jar C:\Users\jmchi\AppData\Local\Temp\surefire18070878601295002741 2026-12-11T15-48-53_656-jvmRun1 surefire-20261211154853773_1tmp surefire_0-20261211154853773_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\jmchi\AppData\Local\Temp\surefire3502998331175307189\surefirebooter-20261211230252840_3.jar C:\Users\jmchi\AppData\Local\Temp\surefire3502998331175307189 2026-12-11T23-02-52_716-jvmRun1 surefire-20261211230252840_1tmp surefire_0-20261211230252840_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Coding\IntelliJ IDEA\CS 2400\emailSpamFilter\target\test-classes;C:\Coding\IntelliJ IDEA\CS 2400\emailSpamFilter\target\classes;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\jmchi\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\jmchi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\jmchi\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\jmchi\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\jmchi\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\jmchi\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\jmchi\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\jmchi\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\jmchi\AppData\Local\Temp\surefire18070878601295002741\surefirebooter-20261211154853773_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\jmchi\AppData\Local\Temp\surefire3502998331175307189\surefirebooter-20261211230252840_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.12+7-LTS-205"/>
@@ -64,11 +64,11 @@
     <property name="java.class.version" value="65.0"/>
   </properties>
   <testcase name="sameTokensProduceSameBitsAndDuplicateInsertionIsIdempotent" classname="MainTest$BloomFilterTests" time="0.0"/>
-  <testcase name="deliberatelySaturatedFilterDemonstratesAFalsePositive" classname="MainTest$BloomFilterTests" time="0.001"/>
-  <testcase name="insertionAndLookupRejectMissingTokens(String)[1]" classname="MainTest$BloomFilterTests" time="0.001"/>
-  <testcase name="insertionAndLookupRejectMissingTokens(String)[2]" classname="MainTest$BloomFilterTests" time="0.0"/>
-  <testcase name="largerCapacityReducesMeasuredFalsePositivesForFixedWorkload" classname="MainTest$BloomFilterTests" time="0.004"/>
+  <testcase name="deliberatelySaturatedFilterDemonstratesAFalsePositive" classname="MainTest$BloomFilterTests" time="0.0"/>
+  <testcase name="insertionAndLookupRejectMissingTokens(String)[1]" classname="MainTest$BloomFilterTests" time="0.002"/>
+  <testcase name="insertionAndLookupRejectMissingTokens(String)[2]" classname="MainTest$BloomFilterTests" time="0.001"/>
+  <testcase name="largerCapacityReducesMeasuredFalsePositivesForFixedWorkload" classname="MainTest$BloomFilterTests" time="0.005"/>
   <testcase name="emptyFilterRejectsUnseenToken" classname="MainTest$BloomFilterTests" time="0.001"/>
-  <testcase name="allInsertedTokensRemainPresent" classname="MainTest$BloomFilterTests" time="0.002"/>
-  <testcase name="capacityAndTargetRateDetermineFilterParameters" classname="MainTest$BloomFilterTests" time="0.002"/>
+  <testcase name="allInsertedTokensRemainPresent" classname="MainTest$BloomFilterTests" time="0.001"/>
+  <testcase name="capacityAndTargetRateDetermineFilterParameters" classname="MainTest$BloomFilterTests" time="0.001"/>
 </testsuite>

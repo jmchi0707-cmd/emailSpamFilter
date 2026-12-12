@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: MainTest$EmailFilteringTests
 -------------------------------------------------------------------------------
-Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.075 s -- in MainTest$EmailFilteringTests
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.096 s -- in MainTest$EmailFilteringTests

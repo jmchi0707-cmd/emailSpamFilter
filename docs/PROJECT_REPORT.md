@@ -88,6 +88,8 @@ The edge expectations for empty input, duplicate and unseen tokens, normalizatio
 ## 8. Demonstration
 #### Link to the demo video. Explain the workflow shown.
 
+https://youtu.be/QT8tJlUilqg
+
 Run `Main.main()` in IntelliJ with the project root as the working directory. From a terminal with the Maven Exec plugin available, use `mvn compile exec:java "-Dexec.mainClass=Main"`. Choose `1` for the final test set, `2` for edge cases, `3` for training/development, or `4` for validation. Each labeled split gets its own confusion matrix. The edge demonstration reports the empty-input rejection and continues through the other cases.
 
 ## 9. Limitations and future work
