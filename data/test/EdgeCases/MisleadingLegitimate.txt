@@ -1,6 +1,0 @@
-From: teacher@example.com
-To: student@example.com
-Subject: Vocabulary homework
-For tomorrow's vocabulary lesson, define these four words:
-prize free gift winner
-Write one sentence for each word in your notebook.

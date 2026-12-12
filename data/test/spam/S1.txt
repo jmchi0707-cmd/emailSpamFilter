@@ -1,5 +1,0 @@
-From: rewards@example.com
-To: student@example.com
-Subject: Claim your prize today
-Congratulations! You are our selected winner.
-Claim your free prize before the offer expires.

@@ -1,5 +1,0 @@
-From: boss@example.com
-To: employee@example.com
-Subject: Work
-Hey employee I need the stats on those papers I gave you earlier today summarized quick
-and in my office by the end of the work day. I appreciate it have a good rest of your day.

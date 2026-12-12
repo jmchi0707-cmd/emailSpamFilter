@@ -26,12 +26,13 @@ import org.junit.jupiter.params.provider.ValueSource;
  */
 @Execution(ExecutionMode.SAME_THREAD)
 class MainTest {
-    private static final Path DATA = Path.of("data", "test");
+    private static final Path DATA = Path.of("data");
+    private static final Path TRAIN = DATA.resolve("train");
     private static final double DELTA = 1.0e-12;
 
     private static EmailSpamFilter fixtureFilter() throws IOException {
         EmailSpamFilter filter = new EmailSpamFilter(50, 0.01, 2);
-        filter.addSuspiciousWord(Files.readString(DATA.resolve("SusWords/susWordsData.txt")));
+        filter.addSuspiciousWord(Files.readString(DATA.resolve("config/susWordsData.txt")));
         return filter;
     }
 
@@ -333,12 +334,12 @@ class MainTest {
     @Nested
     class EmailFilteringTests {
         @ParameterizedTest(name = "{0} -> {1}")
-        @CsvSource({"legitimate/L1.txt,0", "legitimate/L2.txt,0", "legitimate/L3.txt,1",
-                "legitimate/L4.txt,0", "legitimate/L5.txt,0", "spam/S1.txt,2",
-                "spam/S2.txt,2", "spam/S3.txt,2", "spam/S4.txt,2", "spam/S5.txt,1",
-                "EdgeCases/RepeatedTokens.txt,2", "EdgeCases/UnseenTokens.txt,0",
-                "EdgeCases/MixedCaseAndPunctuation.txt,2", "EdgeCases/ReviewBoundary.txt,1",
-                "EdgeCases/MisleadingLegitimate.txt,2", "EdgeCases/MisleadingSpam.txt,0"})
+        @CsvSource({"train/legitimate/L1.txt,0", "train/legitimate/L2.txt,0", "train/legitimate/L3.txt,1",
+                "train/legitimate/L4.txt,0", "train/legitimate/L5.txt,0", "train/spam/S1.txt,2",
+                "train/spam/S2.txt,2", "train/spam/S3.txt,2", "train/spam/S4.txt,2", "train/spam/S5.txt,1",
+                "edge-cases/RepeatedTokens.txt,2", "edge-cases/UnseenTokens.txt,0",
+                "edge-cases/MixedCaseAndPunctuation.txt,2", "edge-cases/ReviewBoundary.txt,1",
+                "edge-cases/MisleadingLegitimate.txt,2", "edge-cases/MisleadingSpam.txt,0"})
         void classifiesLocalFixturesUsingExistingRules(String fixture, int expected) throws IOException {
             EmailSpamFilter filter = fixtureFilter();
             captureOutput(() -> assertEquals(expected, filter.processEmail(readFixture(fixture))));
@@ -348,7 +349,7 @@ class MainTest {
         void rejectsExistingEmptyEmailFixture() throws IOException {
             EmailSpamFilter filter = fixtureFilter();
             assertThrows(IllegalArgumentException.class,
-                    () -> filter.processEmail(readFixture("EdgeCases/EmptyEmail.txt")));
+                    () -> filter.processEmail(readFixture("edge-cases/EmptyEmail.txt")));
         }
 
         @ParameterizedTest
@@ -391,9 +392,9 @@ class MainTest {
             EmailSpamFilter filter = fixtureFilter();
             ConfusionMatrix matrix = new ConfusionMatrix();
             captureOutput(() -> {
-                matrix.process(filter.processEmail(readFixture("EdgeCases/MisleadingLegitimate.txt")),
+                matrix.process(filter.processEmail(readFixture("edge-cases/MisleadingLegitimate.txt")),
                         "legitimate");
-                matrix.process(filter.processEmail(readFixture("EdgeCases/MisleadingSpam.txt")), "spam");
+                matrix.process(filter.processEmail(readFixture("edge-cases/MisleadingSpam.txt")), "spam");
             });
             assertEquals(1, matrix.getFalsePositives(), "A vocabulary lesson is legitimate");
             assertEquals(1, matrix.getFalseNegatives(), "Phishing can avoid suspicious vocabulary");
@@ -401,10 +402,10 @@ class MainTest {
         }
     }
 
-    // Enumerate both labeled folders so additional fixture files join the evaluation.
-    static Stream<Path> labeledEmails() throws IOException {
-        try (Stream<Path> legitimate = Files.list(DATA.resolve("legitimate"));
-             Stream<Path> spam = Files.list(DATA.resolve("spam"))) {
+    // Keep the original correctness checks on the development fixtures.
+    static Stream<Path> trainingEmails() throws IOException {
+        try (Stream<Path> legitimate = Files.list(TRAIN.resolve("legitimate"));
+             Stream<Path> spam = Files.list(TRAIN.resolve("spam"))) {
             return Stream.concat(legitimate, spam).filter(Files::isRegularFile)
                     .filter(path -> path.toString().endsWith(".txt"))
                     .sorted().toList().stream();
@@ -412,8 +413,8 @@ class MainTest {
     }
 
     @ParameterizedTest(name = "labeled fixture: {0}")
-    @MethodSource("labeledEmails")
-    void labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path path) throws IOException {
+    @MethodSource("trainingEmails")
+    void trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path path) throws IOException {
         EmailSpamFilter filter = fixtureFilter();
         int expected = path.getParent().getFileName().toString().equals("spam") ? 2 : 0;
         captureOutput(() -> {
@@ -424,8 +425,8 @@ class MainTest {
     }
 
     @Test
-    void presentationNormalCaseReportsMetricsFromTheLabeledDataset() throws IOException {
-        String output = captureOutput(() -> new Main().testNormalCase());
+    void presentationTrainingCasePreservesTheOriginalDemoMetrics() throws IOException {
+        String output = captureOutput(() -> new Main().evaluateDataset(TRAIN));
         assertAll(
                 () -> assertTrue(output.contains("Total emails processed: 10"), output),
                 () -> assertTrue(output.contains("Automatically classified: 8"), output),
@@ -440,7 +441,37 @@ class MainTest {
     }
 
     @Test
-    void presentationEdgeCaseReportsEmptyEmailAsInvalid() {
-        assertThrows(IllegalArgumentException.class, () -> new Main().testEdgeCase());
+    void presentationNormalCaseReportsOnlyHeldOutTestMetrics() throws IOException {
+        String output = captureOutput(() -> new Main().testNormalCase());
+        assertAll(
+                () -> assertTrue(output.contains("Evaluating test dataset"), output),
+                () -> assertTrue(output.contains("Total emails processed: 10"), output),
+                () -> assertTrue(output.contains("Automatically classified: 8"), output),
+                () -> assertTrue(output.contains("Review: 2"), output),
+                () -> assertTrue(output.contains("True Positive: 3"), output),
+                () -> assertTrue(output.contains("True Negatives: 3"), output),
+                () -> assertTrue(output.contains("False Positives: 1"), output),
+                () -> assertTrue(output.contains("False Negatives: 1"), output),
+                () -> assertTrue(output.contains("Accuracy: 0.75"), output),
+                () -> assertTrue(output.contains("Precision: 0.75"), output),
+                () -> assertTrue(output.contains("Recall: 0.75"), output));
+    }
+
+    @Test
+    void presentationEdgeCaseReportsEmptyEmailAndContinuesWithoutMetrics() throws IOException {
+        String output = captureOutput(() -> new Main().testEdgeCase());
+        int rejection = output.indexOf("Rejected empty email: Email is empty");
+        assertTrue(rejection >= 0, output);
+        try (Stream<Path> files = Files.list(DATA.resolve("edge-cases"))) {
+            for (Path path : files.filter(Files::isRegularFile).sorted().toList()) {
+                int demonstration = output.indexOf("Edge case " + path.getFileName());
+                if (path.getFileName().toString().equals("EmptyEmail.txt")) {
+                    assertTrue(demonstration >= 0 && demonstration < rejection, output);
+                } else {
+                    assertTrue(demonstration > rejection, output);
+                }
+            }
+        }
+        assertFalse(output.contains("Total emails processed:"), output);
     }
 }

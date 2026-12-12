@@ -1,4 +1,0 @@
-From: classmate@example.com
-To: student@example.com
-Subject: Library event
-There is a free workshop at the library tomorrow.

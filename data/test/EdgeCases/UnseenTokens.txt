@@ -1,4 +1,0 @@
-From: classmate@example.com
-To: student@example.com
-Subject: Study session
-Our group meets at the library tomorrow to discuss trees and graphs.

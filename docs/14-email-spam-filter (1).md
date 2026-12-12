@@ -1,3 +1,5 @@
+Document from CS 2400 Class used to base the project on.
+
 # 14. Email Spam Filter
 
 **Difficulty:** Hard

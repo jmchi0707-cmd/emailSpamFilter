@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="MainTest$EmailFilteringTests" time="0.074" tests="35" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="MainTest$EmailFilteringTests" time="0.075" tests="36" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="US"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.12\bin"/>
-    <property name="sun.java.command" value="C:\Users\jmchi\AppData\Local\Temp\surefire2753076973035100006\surefirebooter-20261209184818768_3.jar C:\Users\jmchi\AppData\Local\Temp\surefire2753076973035100006 2026-12-09T18-48-18_668-jvmRun1 surefire-20261209184818768_1tmp surefire_0-20261209184818768_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\jmchi\AppData\Local\Temp\surefire18070878601295002741\surefirebooter-20261211154853773_3.jar C:\Users\jmchi\AppData\Local\Temp\surefire18070878601295002741 2026-12-11T15-48-53_656-jvmRun1 surefire-20261211154853773_1tmp surefire_0-20261211154853773_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Coding\IntelliJ IDEA\CS 2400\emailSpamFilter\target\test-classes;C:\Coding\IntelliJ IDEA\CS 2400\emailSpamFilter\target\classes;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\jmchi\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\jmchi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\jmchi\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\jmchi\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\jmchi\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\jmchi\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\jmchi\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\jmchi\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\jmchi\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\jmchi\AppData\Local\Temp\surefire2753076973035100006\surefirebooter-20261209184818768_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\jmchi\AppData\Local\Temp\surefire18070878601295002741\surefirebooter-20261211154853773_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.12+7-LTS-205"/>
@@ -63,39 +63,40 @@
     <property name="maven.repo.local" value="C:\Users\jmchi\.m2\repository"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[1]" classname="MainTest" time="0.034"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[2]" classname="MainTest" time="0.003"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[3]" classname="MainTest" time="0.002"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[4]" classname="MainTest" time="0.002"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[5]" classname="MainTest" time="0.002"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[6]" classname="MainTest" time="0.001"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[7]" classname="MainTest" time="0.001"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[8]" classname="MainTest" time="0.001"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[9]" classname="MainTest" time="0.001"/>
-  <testcase name="labeledEmailsAreCorrectlyClassifiedOrSentForReview(Path)[10]" classname="MainTest" time="0.001"/>
-  <testcase name="presentationNormalCaseReportsMetricsFromTheLabeledDataset" classname="MainTest" time="0.012"/>
-  <testcase name="presentationEdgeCaseReportsEmptyEmailAsInvalid" classname="MainTest" time="0.002"/>
-  <testcase name="sequentialEmailsDoNotShareSuspiciousWordCounts" classname="MainTest$EmailFilteringTests" time="0.003"/>
-  <testcase name="bloomFalsePositivesAloneCannotMakeAnEmailSpam" classname="MainTest$EmailFilteringTests" time="0.002"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[1]" classname="MainTest" time="0.043"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[2]" classname="MainTest" time="0.004"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[3]" classname="MainTest" time="0.002"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[4]" classname="MainTest" time="0.002"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[5]" classname="MainTest" time="0.002"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[6]" classname="MainTest" time="0.001"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[7]" classname="MainTest" time="0.001"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[8]" classname="MainTest" time="0.002"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[9]" classname="MainTest" time="0.001"/>
+  <testcase name="trainingEmailsAreCorrectlyClassifiedOrSentForReview(Path)[10]" classname="MainTest" time="0.001"/>
+  <testcase name="presentationTrainingCasePreservesTheOriginalDemoMetrics" classname="MainTest" time="0.012"/>
+  <testcase name="presentationEdgeCaseReportsEmptyEmailAndContinuesWithoutMetrics" classname="MainTest" time="0.005"/>
+  <testcase name="presentationNormalCaseReportsOnlyHeldOutTestMetrics" classname="MainTest" time="0.005"/>
+  <testcase name="sequentialEmailsDoNotShareSuspiciousWordCounts" classname="MainTest$EmailFilteringTests" time="0.002"/>
+  <testcase name="bloomFalsePositivesAloneCannotMakeAnEmailSpam" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="misleadingFixturesExposeFalsePositivesAndFalseNegatives" classname="MainTest$EmailFilteringTests" time="0.003"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[1]" classname="MainTest$EmailFilteringTests" time="0.005"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[2]" classname="MainTest$EmailFilteringTests" time="0.002"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[3]" classname="MainTest$EmailFilteringTests" time="0.001"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[4]" classname="MainTest$EmailFilteringTests" time="0.001"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[5]" classname="MainTest$EmailFilteringTests" time="0.002"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[6]" classname="MainTest$EmailFilteringTests" time="0.001"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[7]" classname="MainTest$EmailFilteringTests" time="0.001"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[1]" classname="MainTest$EmailFilteringTests" time="0.007"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[2]" classname="MainTest$EmailFilteringTests" time="0.001"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[3]" classname="MainTest$EmailFilteringTests" time="0.002"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[4]" classname="MainTest$EmailFilteringTests" time="0.002"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[5]" classname="MainTest$EmailFilteringTests" time="0.001"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[6]" classname="MainTest$EmailFilteringTests" time="0.002"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[7]" classname="MainTest$EmailFilteringTests" time="0.002"/>
   <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[8]" classname="MainTest$EmailFilteringTests" time="0.002"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[9]" classname="MainTest$EmailFilteringTests" time="0.002"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[9]" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[10]" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[11]" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[12]" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[13]" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[14]" classname="MainTest$EmailFilteringTests" time="0.001"/>
-  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[15]" classname="MainTest$EmailFilteringTests" time="0.0"/>
+  <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[15]" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="classifiesLocalFixturesUsingExistingRules(String, int)[16]" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="suspiciousVocabularyIsNormalizedBeforeMembershipChecks" classname="MainTest$EmailFilteringTests" time="0.001"/>
   <testcase name="nonemptyMessagesWithoutTokensAreLegitimate(String)[1]" classname="MainTest$EmailFilteringTests" time="0.001"/>
-  <testcase name="nonemptyMessagesWithoutTokensAreLegitimate(String)[2]" classname="MainTest$EmailFilteringTests" time="0.0"/>
-  <testcase name="rejectsExistingEmptyEmailFixture" classname="MainTest$EmailFilteringTests" time="0.001"/>
+  <testcase name="nonemptyMessagesWithoutTokensAreLegitimate(String)[2]" classname="MainTest$EmailFilteringTests" time="0.001"/>
+  <testcase name="rejectsExistingEmptyEmailFixture" classname="MainTest$EmailFilteringTests" time="0.002"/>
 </testsuite>

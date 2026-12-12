@@ -1,3 +1,4 @@
+This is very incomplete used mostly to think things out but most of that was done through just writing the code and hoping it work then correcting it. Just trial and error.
 # Notes
 
 ## Things to learn
