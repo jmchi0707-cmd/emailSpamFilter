@@ -1,0 +1,6 @@
+From: conductor@example.com
+To: altos@example.com
+Subject: Thursday rehearsal room
+
+The auditorium floor is being refinished. Please bring your scores to room twelve
+on Thursday. We'll start with the second movement.

@@ -1,0 +1,6 @@
+From: mechanic@example.com
+To: cyclist@example.com
+Subject: Your bicycle is ready
+
+I replaced the rear brake cable and tested both brakes. The final price is on
+your receipt. You can pick up the bike before six.

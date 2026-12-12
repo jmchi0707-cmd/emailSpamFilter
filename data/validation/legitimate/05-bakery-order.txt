@@ -1,0 +1,6 @@
+From: baker@example.com
+To: cafe@example.com
+Subject: Rye delivery on Wednesday
+
+I packed six rye loaves for the morning delivery. The driver will use your side
+entrance so the crates won't block the counter.

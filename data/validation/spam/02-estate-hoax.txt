@@ -1,0 +1,6 @@
+From: estatesdesk@example.com
+To: resident@example.com
+Subject: Notice from the Rellin estate
+
+You have been named in a will. The transfer requires an advance processing
+payment. Reply if you are ready to send the payment.

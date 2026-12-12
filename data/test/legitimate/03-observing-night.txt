@@ -1,0 +1,6 @@
+From: observatory@example.com
+To: members@example.com
+Subject: Cloud cover at the observatory
+
+Clouds are forecast after dusk, so we're moving the telescope session to Sunday.
+I'll open the dome half an hour before sunset.

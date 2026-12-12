@@ -1,0 +1,6 @@
+From: pantry@example.com
+To: subscribers@example.com
+Subject: Saturday pantry bulletin
+
+The pantry will hand out free groceries and grocery gift cards on Saturday.
+Parking is limited. For pickup information, ask a volunteer at the entrance.

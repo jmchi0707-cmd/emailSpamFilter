@@ -1,0 +1,8 @@
+From: rewards@example.com
+To: student@example.com
+Subject: New hero preview
+
+You've been granted special limited access to see the next upcoming Skyline Rivals hero for free!
+You'll need to provide some information regarding your account soon.
+Congrats!!
+Skyline Rivals team

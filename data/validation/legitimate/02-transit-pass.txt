@@ -1,0 +1,6 @@
+From: transitdesk@example.com
+To: rider@example.com
+Subject: Your replacement bus pass
+
+We found the envelope you left at the desk. There's no charge for a replacement
+this month. Bring your old pass when you stop by.

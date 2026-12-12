@@ -1,0 +1,6 @@
+From: impostor@example.com
+To: student@example.com
+Subject: Account suspension
+
+Your account will be suspended tonight.
+Send your password and bank details to impostor@example.com immediately.

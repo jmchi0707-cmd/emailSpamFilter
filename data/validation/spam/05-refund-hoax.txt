@@ -1,0 +1,6 @@
+From: waterrebate@example.com
+To: tenant@example.com
+Subject: Household water rebate
+
+Our records show an overpayment on a meter attached to your building. Send us
+your banking details so we can deposit the balance.

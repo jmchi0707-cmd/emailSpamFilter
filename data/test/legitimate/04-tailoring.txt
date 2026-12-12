@@ -1,0 +1,6 @@
+From: alterations@example.com
+To: customer@example.com
+Subject: Jacket fitting
+
+The jacket is basted and ready for your fitting. Please bring the shirt you
+intend to wear with it so I can check the sleeve length.

@@ -1,0 +1,8 @@
+From: business@example.com
+To: customer@example.com
+Subject: Returning a Product
+
+Hi Thank you for reaching out to our customer support. Yes we do accept returns within a 7 day period for
+our products. Please refer to our return page on our website for additional information.
+Don't be afraid to reach back out if you need anymore info or something elaborated on after checking the page.
+Thank you for your purchase.

@@ -1,0 +1,6 @@
+From: listingsales@example.com
+To: shopkeeper@example.com
+Subject: Preferred placement in our directory
+
+We added your shop to our directory without a request. Claim this special
+promotion to move your listing to the top. The offer ends Friday.

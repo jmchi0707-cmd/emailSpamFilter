@@ -1,0 +1,6 @@
+From: sweepoutreach@example.com
+To: resident@example.com
+Subject: Chimney inspection in your neighborhood
+
+We're emailing everyone on a purchased neighborhood list. We can offer a free
+inspection tomorrow if you reply with your street address.

@@ -1,0 +1,7 @@
+From: classAnnouncement@example.com
+To: student@example.com
+Subject: Project date pushed back
+
+Dear all students in this class the 2nd project of this semester has been pushed back to the following
+week's sunday due to problems with the class portal and other software. We'll continue
+our lectures and all that just the project and some assignments will be pushed back.

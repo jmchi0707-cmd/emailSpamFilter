@@ -1,0 +1,6 @@
+From: bulkmail@example.com
+To: reader@example.com
+Subject: Trial issue for new subscribers
+
+We obtained your address from a mailing broker. The first issue is free if you
+order a year of our magazine today.

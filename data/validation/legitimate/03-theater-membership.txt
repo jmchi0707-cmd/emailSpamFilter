@@ -1,0 +1,6 @@
+From: boxoffice@example.com
+To: member@example.com
+Subject: Your theater membership benefits
+
+Your membership includes a free ticket for the winter matinee. If you want to
+bring a guest, we'll honor the member price at the box office.

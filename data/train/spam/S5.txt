@@ -1,0 +1,7 @@
+From: rewards@example.com
+To: student@example.com
+Subject: Data selling
+
+Hey if you're strapped for cash we have a special deal for you. If you give us you're
+data we can sell it and give you a cut of pay of you're data. Only limited time make sure
+to contact us by the end of the week or it'll be null.

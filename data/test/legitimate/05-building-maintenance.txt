@@ -1,0 +1,6 @@
+From: custodian@example.com
+To: occupants@example.com
+Subject: Stairwell closure Tuesday morning
+
+We're repainting the west stairwell between eight and eleven. Please use the
+east stairwell until the signs come down.
