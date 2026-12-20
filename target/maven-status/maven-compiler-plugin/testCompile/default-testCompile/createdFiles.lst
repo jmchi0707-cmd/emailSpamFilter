@@ -1,7 +1,0 @@
-MainTest.class
-MainTest$BloomFilterTests.class
-MainTest$ClassifierTests.class
-MainTest$OutputAction.class
-MainTest$ConfusionMatrixTests.class
-MainTest$TextProcessingTests.class
-MainTest$EmailFilteringTests.class
